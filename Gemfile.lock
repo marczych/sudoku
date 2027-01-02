@@ -2,9 +2,9 @@ GEM
   remote: https://rubygems.org/
   specs:
     docopt (0.6.1)
-    power_assert (3.1.0)
+    power_assert (3.1.1)
     rake (13.4.2)
-    test-unit (3.7.9)
+    test-unit (3.8.0)
       power_assert
 
 PLATFORMS
@@ -13,7 +13,7 @@ PLATFORMS
 DEPENDENCIES
   docopt (~> 0.6.1)
   rake (~> 13.4)
-  test-unit (~> 3.7)
+  test-unit (~> 3.8)
 
 BUNDLED WITH
    2.4.4
